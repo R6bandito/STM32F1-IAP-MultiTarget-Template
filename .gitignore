@@ -1,0 +1,23 @@
+*.uvguix.*
+*.uvoptx
+*.scvd
+*.dbgf
+*.dep
+*.iex
+*.plg
+*.htm
+*.bak
+*.lnp
+*.lst
+*.map
+*.crf
+*.d
+*.o
+*.axf
+*.hex
+
+# 临时文件夹
+Objects/
+Listings/
+RTE/_*
+DebugConfig/
